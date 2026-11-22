@@ -110,6 +110,16 @@
   "bytes": 72303
  },
  {
+  "project_id": "2020-004414PRJ",
+  "slug": "2020-004414prj",
+  "path": "media/2020-004414prj.jpg",
+  "source": "parcel_aerial",
+  "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "caption": "The site today - aerial imagery (Esri World Imagery)",
+  "fetched_at": "2026-11-22T22:32:19.511701+00:00",
+  "bytes": 79962
+ },
+ {
   "project_id": "2020-005253PRJ",
   "slug": "2020-005253prj",
   "path": "media/2020-005253prj.jpg",
@@ -298,6 +308,16 @@
   "caption": "The site today - aerial imagery (Esri World Imagery)",
   "fetched_at": "2026-09-07T19:21:33.792925+00:00",
   "bytes": 67705
+ },
+ {
+  "project_id": "2025-007856PRJ",
+  "slug": "2025-007856prj",
+  "path": "media/2025-007856prj.jpg",
+  "source": "parcel_aerial",
+  "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "caption": "The site today - aerial imagery (Esri World Imagery)",
+  "fetched_at": "2026-11-22T22:32:07.307464+00:00",
+  "bytes": 82858
  },
  {
   "project_id": "BL1939001",
@@ -598,6 +618,16 @@
   "caption": "The site today - aerial imagery (Esri World Imagery)",
   "fetched_at": "2026-09-07T19:20:22.890468+00:00",
   "bytes": 61639
+ },
+ {
+  "project_id": "PERMIT-202010287628",
+  "slug": "permit-202010287628",
+  "path": "media/permit-202010287628.jpg",
+  "source": "parcel_aerial",
+  "source_url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+  "caption": "The site today - aerial imagery (Esri World Imagery)",
+  "fetched_at": "2026-11-22T22:32:13.866037+00:00",
+  "bytes": 74614
  },
  {
   "project_id": "PERMIT-202207219033",
