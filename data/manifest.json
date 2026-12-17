@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-22T22:31:57.100725+00:00",
+  "generated_at": "2026-12-17T23:51:40.385850+00:00",
   "sources": [
     {
       "source": "pipeline",
       "title": "San Francisco Development Pipeline",
       "resource_id": "6jgi-cpb4",
-      "fetched_at": "2026-11-22T22:31:58.073904+00:00",
+      "fetched_at": "2026-12-17T23:51:42.314790+00:00",
       "source_updated_at": "2026-11-18T21:14:29+00:00",
       "row_count": 546,
       "where": "current_status in ('Construction', 'BP Issued') and (net_pipeline_units::number) > 0"
@@ -14,27 +14,27 @@
       "source": "permits",
       "title": "Building Permits",
       "resource_id": "i98e-djp9",
-      "fetched_at": "2026-11-22T22:31:58.868204+00:00",
-      "source_updated_at": "2026-11-22T13:36:38+00:00",
-      "row_count": 119,
-      "where": "(permit_type in ('1', '2') and status in ('issued', 'reinstated') and proposed_units IS NOT NULL and (proposed_units::number) >= 1 and issued_date > '2024-12-02T00:00:00') or (permit_type = '3' and status in ('issued', 'reinstated') and (proposed_units::number) >= 10 and issued_date > '2024-12-02T00:00:00' and (upper(description) like '%SHORING FOR NEW%' or upper(description) like '%SHORING AND EXCAVATION%' or upper(description) like '%EXCAVATION FOR NEW%' or upper(description) like '%FOUNDATION FOR NEW%' or upper(description) like '%TOWER CRANE%' or upper(description) like '%SOLDIER PILE%' or upper(description) like '%SOLDIER BEAM%'))"
+      "fetched_at": "2026-12-17T23:51:43.783029+00:00",
+      "source_updated_at": "2026-12-16T13:57:42+00:00",
+      "row_count": 115,
+      "where": "(permit_type in ('1', '2') and status in ('issued', 'reinstated') and proposed_units IS NOT NULL and (proposed_units::number) >= 1 and issued_date > '2024-12-27T00:00:00') or (permit_type = '3' and status in ('issued', 'reinstated') and (proposed_units::number) >= 10 and issued_date > '2024-12-27T00:00:00' and (upper(description) like '%SHORING FOR NEW%' or upper(description) like '%SHORING AND EXCAVATION%' or upper(description) like '%EXCAVATION FOR NEW%' or upper(description) like '%FOUNDATION FOR NEW%' or upper(description) like '%TOWER CRANE%' or upper(description) like '%SOLDIER PILE%' or upper(description) like '%SOLDIER BEAM%'))"
     },
     {
       "source": "completions",
       "title": "Housing Production 2005-present",
       "resource_id": "xdht-4php",
-      "fetched_at": "2026-11-22T22:31:59.886027+00:00",
-      "source_updated_at": "2026-11-20T05:04:29+00:00",
-      "row_count": 2062,
+      "fetched_at": "2026-12-17T23:51:49.530250+00:00",
+      "source_updated_at": "2026-12-11T05:05:44+00:00",
+      "row_count": 2097,
       "where": "latest_completion_date >= '2020-01-01T00:00:00'"
     },
     {
       "source": "completion_certs",
       "title": "Dwelling Unit Completion Counts by Building Permit",
       "resource_id": "j67f-aayr",
-      "fetched_at": "2026-11-22T22:32:00.695501+00:00",
-      "source_updated_at": "2026-11-03T17:42:21+00:00",
-      "row_count": 1902,
+      "fetched_at": "2026-12-17T23:51:51.007151+00:00",
+      "source_updated_at": "2026-12-04T22:02:40+00:00",
+      "row_count": 1907,
       "where": "date_issued >= '2020-01-01T00:00:00'"
     }
   ]
