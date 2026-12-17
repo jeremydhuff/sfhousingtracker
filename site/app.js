@@ -93,7 +93,7 @@ function renderMasthead() {
     { cls: "permit", n: num(s.permitted_units), lbl: "construction permit issued, not started",
       sub: `${s.permitted_projects} projects` },
     { cls: "done", n: num(s.completed_this_year_units),
-      lbl: `homes finished in ${s.year} so far`,
+      lbl: `net homes added in ${s.year} so far`,
       sub: `${num(s.completed_gross_units)} completed &minus; ${num(s.completed_lost_units)} lost &middot; ${num(s.completed_prev_year_full)} in all of ${s.year - 1}` },
     { cls: "aff", n: (s.affordable_active_pct || 0) + "%",
       lbl: "BMR, where the count is known",
